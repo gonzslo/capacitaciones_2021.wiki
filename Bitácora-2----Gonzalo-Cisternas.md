@@ -1,0 +1,2 @@
+Durante la semana se nos capacitó sobre cómo programar distintas acciones para el duckiebot dentro del entorno de simulación, a su vez con una pequeña introducción a Git y Github.
+Estas fueron mis principales complicaciones, ya que no pude encontrar la razón por la cual no se me permite enviar mi archivo de python para controlar el duckiebot. INtenté con las funciones enseñadas tanto como commit, push y pull, pero no tuve éxito. Seguiré viendo para mejorar mi progreso y aprendizaje.
