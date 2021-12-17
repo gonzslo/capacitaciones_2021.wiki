@@ -1,0 +1,5 @@
+Durante la semana se nos capacitó sobre cómo programar distintas acciones para el duckiebot dentro del entorno de simulación, a su vez con una pequeña introducción a Git y Github. Estas fueron mis principales complicaciones, ya que no pude encontrar la razón por la cual no se me permite enviar mi archivo de python para controlar el duckiebot. INtenté con las funciones enseñadas tanto como commit, push y pull, pero no tuve éxito. Seguiré viendo para mejorar mi progreso y aprendizaje.
+
+En esta semana se realizó la capacitación sobre Visión Computacional. Esta sería bastante importante ya que sería escencial para el desarrollo de múltiples proyectos que se realizan en Duckietown. Conceptos como los códigos de color, algoritmos de reconocimiento de formas, etc; sentaron las bases de esta área de conocimiento.
+Tuve bastantes problemas para realizar el desafío, pero eventualmente logré crear la máscara para que se visualizara la imagen filtrada solo con el color de los patos. 
+Si no se subió a tiempo, ahora debería poder verse correctamente. 😄 
